@@ -1,0 +1,10 @@
+.venv/
+.cache/
+__pycache__/
+catboost_info/
+submission.csv
+submission-top10.txt
+data/
+result/
+*.zip
+.DS_Store
